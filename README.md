@@ -53,7 +53,7 @@ Repositório de estudos e atividades da disciplina de **Cálculo Numérico** (Un
 | --- | --- |
 | [Atividade 1.ipynb](Atividade%201.ipynb) | Atividade 1 da disciplina |
 | [Atividade 2.ipynb](Atividade%202.ipynb) | Atividade 2 da disciplina |
-| [Atividade 3.ipynb](Atividade%203.ipynb) | Atividade 3 da disciplina |
+| [Atividade 3.ipynb](Atividade%203.ipynb) |  Métodos da bisseção, de Newton e da secante para encontrar raízes de equações f(x) = 0 |
 | [python_comandos_basicos.ipynb](python_comandos_basicos.ipynb) | Guia de consulta rápida de comandos básicos de Python |
 
 ## Estrutura do repositório
