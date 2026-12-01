@@ -51,7 +51,7 @@ Repositório de estudos e atividades da disciplina de **Cálculo Numérico** (Un
 
 | Notebook | Descrição |
 | --- | --- |
-| [Atividade 1.ipynb](Atividade%201.ipynb) | Atividade 1 da disciplina |
+| [Atividade 1.ipynb](Atividade%201.ipynb) | Erros numéricos em aplicações simples |
 | [Atividade 2.ipynb](Atividade%202.ipynb) | Escoamento de Couette |
 | [Atividade 3.ipynb](Atividade%203.ipynb) |  Métodos da bisseção, de Newton e da secante para encontrar raízes de equações f(x) = 0 |
 | [python_comandos_basicos.ipynb](python_comandos_basicos.ipynb) | Guia de consulta rápida de comandos básicos de Python |
